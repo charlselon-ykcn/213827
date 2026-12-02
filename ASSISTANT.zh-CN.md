@@ -3,7 +3,7 @@
 以工程蓝图、结构示意和模块拆解展示产品组成，适合技术产品与工作流讲解。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-blueprint
-版本: 2.6.6-alpha.3
+版本: 2.6.6
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料
